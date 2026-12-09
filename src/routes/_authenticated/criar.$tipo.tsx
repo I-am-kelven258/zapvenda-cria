@@ -117,7 +117,7 @@ function BancoIA() {
                   <h3 className="mt-5 text-lg font-bold tracking-tight text-foreground">{tool.name}</h3>
                   <p className="mt-1 text-xs font-semibold text-rose-600 dark:text-rose-400">{tool.role}</p>
                   <p className="mt-3 flex-1 text-sm leading-6 text-muted-foreground">{tool.description}</p>
-                  <a href={tool.url} target="_blank" rel="noopener noreferrer" className="mt-5 inline-flex h-11 items-center justify-center gap-2 rounded-xl bg-rose-600 px-4 text-sm font-bold text-white shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:bg-rose-700 hover:shadow-lg hover:shadow-rose-600/20">
+                  <a href={tool.url} target="_blank" rel="noopener noreferrer" className="relative z-10 mt-5 flex h-11 w-full shrink-0 items-center justify-center gap-2 rounded-xl bg-rose-600 px-4 text-sm font-bold text-white shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:bg-rose-700 hover:shadow-lg hover:shadow-rose-600/20">
                     Aceder a IA <ArrowUpRight className="h-4 w-4" />
                   </a>
                 </article>
