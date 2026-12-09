@@ -12,7 +12,7 @@ const DESTINOS_IA: Record<string, { nome: string; titulo: string; descricao: str
     nome: "Lovable",
     titulo: "Transforma este plano num aplicativo",
     descricao: "Abre o Lovable e utiliza o conteúdo acima como instrução para construir o teu aplicativo.",
-    botao: "Criar aplicativo no Lovable",
+    botao: "Aceder ao Lovable",
     url: "https://lovable.dev",
     Icone: Code2,
   },
@@ -20,7 +20,7 @@ const DESTINOS_IA: Record<string, { nome: string; titulo: string; descricao: str
     nome: "Lovable",
     titulo: "Transforma esta copy numa página de vendas",
     descricao: "Abre o Lovable e utiliza a estrutura e os textos acima para criar a tua página de vendas.",
-    botao: "Criar página no Lovable",
+    botao: "Aceder ao Lovable",
     url: "https://lovable.dev",
     Icone: WandSparkles,
   },
@@ -43,7 +43,7 @@ export function AcaoCriarComIA({ tipo }: { tipo: string }) {
     <a href={destino.url} target="_blank" rel="noopener noreferrer" aria-label={destino.botao} title={destino.descricao}
       className="flex min-h-12 min-w-0 items-center justify-center gap-1 rounded-xl border border-rose-500/30 bg-gradient-to-r from-rose-600 to-red-500 px-1.5 py-3 text-center text-[11px] font-bold text-white shadow-lg shadow-rose-600/20 transition-all duration-200 hover:-translate-y-0.5 hover:from-rose-700 hover:to-red-600 hover:shadow-xl sm:gap-2 sm:px-3 sm:py-3.5 sm:text-sm">
       <Icone className="h-5 w-5 shrink-0" />
-      <span>Criar com IA</span>
+      <span>{destino.nome === "Lovable" ? "Aceder" : "Criar com IA"}</span>
       <ExternalLink className="h-4 w-4 shrink-0" />
     </a>
   );
